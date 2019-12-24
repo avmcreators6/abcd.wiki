@@ -14,3 +14,8 @@ https://securegw.paytm.in/link/1562387812158/LL_7304123?s_id=5d2025722b7aee556e4
 1 Rs
 
 https://paytm.business/link/1577191825045/LL_26118473?s_id=5e0209bbb1b210db66e4c482&height=786&width=393
+
+
+10Rs
+
+https://paytm.business/link/1577192248007/LL_26118667?s_id=5e020b53c96ca3ca72da0679&height=786&width=393
